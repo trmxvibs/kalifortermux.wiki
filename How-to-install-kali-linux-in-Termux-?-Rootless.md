@@ -63,3 +63,5 @@ Contributions to improve this script or the README file are welcome! If you have
 ## License
 
 This script is licensed under the [MIT License](LICENSE).
+# chroot/kali-arm64/etc/resolv.conf no such file or directory
+This new error also fixed
